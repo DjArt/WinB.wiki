@@ -192,7 +192,7 @@ This is last version of Windows that supports Surface RT.
 ## Obtaining scripts
 Download this repository as ZIP archive and unpack somewhere. Will better if path will not contain any non-English symbols and spaces.
 ## Copying files
-1. All ARM32 images must be copied to `source\arm\Images\` folder. Files should have special names. Look into Supported Version section.
+1. All ARM32 images must be copied to `source\arm\Images\` folder. Files should have special names. Look into [Supported Versions](https://github.com/DjArt/WinB/wiki/How-to-build-Windows-10-ARM32-image%3F#supported-versions) section.
 2. Windows 10 ARM64 image must be copied to `source\arm64\Images\` folder. Also must have special name.
 3. All ARM32 servicing packages, except `WinPE-Setup.cab`, `WinPE-Setup-Client.cab` and `WinPE-Setup-Server.cab` must be copied to `source\arm\Packages\*version*\` folder. `*version*` is version of your servicing image without last number, example: `10.0.18362`. Also, temporary, `WinPE-NetFx.cab`, `WinPE-PowerShell.cab`, `WinPE-WMI.cab` and `WinPE-SecureStartup.cab` must be named as `1 WinPE-NetFx.cab`, `2 WinPE-PowerShell.cab`, `3 WinPE-WMI.cab` and `4 WinPE-SecureStartup.cab`.
 ### Optional
